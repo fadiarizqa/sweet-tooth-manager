@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "name": "Chocolate Lava Cake",
+    "price": 25000,
+    "stock": 10
+  },
+  {
+    "id": "2",
+    "name": "Matcha Tiramisu",
+    "price": 30000,
+    "stock": 4
+  },
+  {
+    "id": "1764933075969",
+    "name": "Korean Salt Bread",
+    "price": 20000,
+    "stock": 10
+  },
+  {
+    "id": "1764934901574",
+    "name": "Souffle Pancake",
+    "price": 15000,
+    "stock": 15
+  },
+  {
+    "id": "1764934909724",
+    "name": "Eclair",
+    "price": 35000,
+    "stock": 7
+  },
+  {
+    "id": "1764934926851",
+    "name": "Croissant",
+    "price": 22000,
+    "stock": 20
+  }
+]
